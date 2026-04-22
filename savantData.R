@@ -1,0 +1,8 @@
+devtools::install_github('saberpowers/sabRmetrics')
+library(sabRmetrics)
+install.packages('parallelly')
+library(parallelly)
+install.packages('dplyr')
+library(dplyr)
+install.packages('httr')
+library(httr)
